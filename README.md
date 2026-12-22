@@ -66,7 +66,7 @@ I build **reliable backend and AI systems**, and I own my work end to end, from 
 - 📊 **Evaluation module:** tool-call assertions plus an LLM-as-judge prompt that scores relevance, correctness and format
 - 🔐 API keys kept out of the code in a git-ignored `.env` file
 
-🔗 **Repository:** [github.com/Abhillaahsh/[repo-name]](https://github.com/Abhillaahsh/[repo-name])
+🔗 **Repository:** [https://github.com/Abhillaahsh/AI_Shopping_Agent])
 
 <br/>
 
@@ -87,7 +87,7 @@ I build **reliable backend and AI systems**, and I own my work end to end, from 
 - 📏 **Evaluation script** reporting ticket recall@3 on 10 hand-written questions
 - 💻 Streamlit UI and a CLI, with documented setup steps
 
-🔗 **Repository:** [github.com/Abhillaahsh/[repo-name]](https://github.com/Abhillaahsh/[repo-name])
+🔗 **Repository:** [https://github.com/Abhillaahsh/RAG-Telecom-Chatbot]
 
 ---
 
