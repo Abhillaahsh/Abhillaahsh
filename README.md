@@ -2,7 +2,7 @@
 <!-- HEADER BANNER -->
 <div align="center"> 
 
-<img src="header.gif" alt="Mannepalli Abhilash" width="100%" />
+<img src="header.gif" alt="Abhilash Mannepalli" width="100%" />
 
 # Mannepalli Abhilash
 ### Python Backend & AI Developer
