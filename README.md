@@ -1,4 +1,4 @@
-<img width="999" height="408" alt="1883de5bfee36b043b973bef00c561e0" src="https://github.com/user-attachments/assets/cf5cc90d-cb5c-4f43-95ca-6cb34e35e471" />
+<img width="1000" height="400" alt="tumblr_owi25v6uAo1r4gsiio1_1280" src="https://github.com/user-attachments/assets/1906cd74-9a7e-4c68-a5f1-e2ea213c3a26" />
 
 
 <!-- HEADER BANNER -->
@@ -227,4 +227,5 @@ I'm looking for **Python Developer, Backend Developer and AI Engineer** roles.
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi0009)
 [![Email](https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mannepalli000@gmail.com)
-[![+918309197899]](+918309197899)
+
+[+918309197899](+918309197899)
