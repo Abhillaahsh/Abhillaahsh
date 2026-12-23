@@ -1,4 +1,5 @@
-[<img width="999" height="408" alt="1883de5bfee36b043b973bef00c561e0" src="https://github.com/user-attachments/assets/7480b110-e694-4ac7-b0d3-a37fc08dc96a" />](https://www.google.com/imgres?q=cover%20photo%20for%20github%20gif%20for%20cse%20students&imgurl=https%3A%2F%2F68.media.tumblr.com%2F61d4fea89f86eb4cb5a7e616d9cd4832%2Ftumblr_owi25v6uAo1r4gsiio1_1280.gif&imgrefurl=https%3A%2F%2Fwww.pinterest.com%2Fideas%2Fgithub-banner-gif%2F927234566372%2F&docid=kRyydSwAdpd4_M&tbnid=dMsok2vnPoYIOM&vet=12ahUKEwiqu6KAm-mYAxWIkeEIHdNwGy0QnPAOegUIggEQAA..i&w=1000&h=300&hcb=2&ved=2ahUKEwiqu6KAm-mYAxWIkeEIHdNwGy0QnPAOegUIggEQAA)
+<img width="1280" height="335" alt="1592483610572" src="https://github.com/user-attachments/assets/02383f29-a471-4898-87d8-fcd73801913f" />
+
 <!-- HEADER BANNER -->
 <div align="center"> 
 
