@@ -208,7 +208,7 @@ Sri Venkateswara University College of Engineering, Tirupati
 
 ## 📊 GitHub Stats
 
-<<div align="center">
+<div align="center">
 
   
   <br/>
