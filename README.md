@@ -210,10 +210,7 @@ Sri Venkateswara University College of Engineering, Tirupati
 
 <<div align="center">
 
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Abhillaahsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
-
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Abhillaahsh&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
-
+  
   <br/>
 
   <img src="https://streak-stats.demolab.com/?user=Abhillaahsh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
