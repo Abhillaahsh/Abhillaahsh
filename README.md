@@ -7,10 +7,10 @@
 <img src="header.gif" alt="Abhilash Mannepalli" width="100%" />
 
 # Mannepalli Abhilash
-### Python Backend & AI Developer
+### Python Developer & AI & Machine Learning Developer
 
 <a href="https://github.com/Abhillaahsh">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Python+Backend+%26+AI+Developer;FastAPI+%7C+SQL+%7C+Docker+%7C+Pytest;LLM+Agents+%26+RAG+Chatbots+with+Guardrails;%7C+3+Internships" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Python+Developer+%26+AI+Machine+Learning+Developer;FastAPI+%7C+SQL+%7C+Docker+%7C+Pytest;LLM+Agents+%26+RAG+Chatbots+with+Guardrails;%7C+3+Internships" alt="Typing animation" />
 </a>
 
 <br/>
@@ -210,9 +210,8 @@ Sri Venkateswara University College of Engineering, Tirupati
 
 <div align="center">
   
-<img height="180" src="https://shion.dev" alt="GitHub Stats" />
 username=Abhillaahsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
-<img height="180" src="https://shion.dev" alt="Top Languages" />
+
 username=Abhillaahsh&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
 <br/>
