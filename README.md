@@ -208,20 +208,19 @@ Sri Venkateswara University College of Engineering, Tirupati
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  
-username=Abhillaahsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
+## GitHub Stats
 
-username=Abhillaahsh&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Abhillaahsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
+</p>
 
-<br/>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhillaahsh&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+</p>
 
-<img src="https://streak-stats.demolab.com/?user=Abhillaahsh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-
----
+<p>
+  <img src="https://streak-stats.demolab.com/?user=Abhillaahsh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ## 📫 Let's Connect
 
