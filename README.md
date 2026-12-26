@@ -210,15 +210,16 @@ Sri Venkateswara University College of Engineering, Tirupati
 
 <div align="center">
 
-<img src="https://shion.dev" alt="GitHub stats" />
+<img src="https://vercel.app" alt="GitHub stats" />
 
-<img src="https://shion.dev" alt="Top languages" />
+<img src="https://vercel.app" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Abhillaahsh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://demolab.com" alt="GitHub streak" />
 
 </div>
+
 
 
 ---
