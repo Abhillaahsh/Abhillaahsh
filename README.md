@@ -209,17 +209,16 @@ Sri Venkateswara University College of Engineering, Tirupati
 ## 📊 GitHub Stats
 
 <div align="center">
+  
+username=Abhillaahsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
 
-<img src="https://vercel.app" alt="GitHub stats" />
-
-<img src="https://vercel.app" alt="Top languages" />
+username=Abhillaahsh&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
 <br/>
 
-<img src="https://demolab.com" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Abhillaahsh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
-
 
 
 ---
